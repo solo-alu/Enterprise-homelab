@@ -1,0 +1,33 @@
+# Keep secrets and raw device data out of this repo.
+# Configs are sanitized before they're committed.
+
+# Credentials and keys
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.env
+*.env
+secrets/
+*vault_pass*
+.vault_pass*
+
+# Raw, unsanitized device configs and backups
+backups/
+raw-configs/
+*.running-config
+*-unsanitized*
+
+# OPNsense / Proxmox exports
+config-*.xml
+*.vma
+*.vma.zst
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/
