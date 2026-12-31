@@ -57,7 +57,7 @@ A Linux bridge is a virtual switch inside Proxmox. VMs connect to bridges the wa
 
 | Bridge | Physical port | IP | Purpose | Status |
 |---|---|---|---|---|
-| `vmbr0` | Onboard Eth1 | 10.10.99.21/24 | Proxmox management (web UI, SSH) | ✅ Created at install |
+| `vmbr0` | Onboard Eth1 | 10.10.99.21/24 | Proxmox management (web UI, SSH) | ✅ Configured |
 | `vmbr1` | Mellanox port 1 (10G) | none | VLAN-aware trunk carrying all lab VLANs to VMs | ⏳ Planned |
 | `vmbr2` | Onboard Eth2 | none | OPNsense WAN, ISP-facing | ⏳ Planned |
 

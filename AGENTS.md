@@ -43,7 +43,7 @@ If a task seems to require any of the above, **stop and ask the owner** instead 
 ```
 enterprise-homelab/
 ├── AGENTS.md                 ← this file
-├── README.md                 ← portfolio front page: summary, topology, progress, end state
+├── README.md                 ← front page: summary, topology, progress, end state
 ├── .gitignore                ← blocks secrets and raw configs
 └── docs/
     ├── hardware.md           ← inventory, roles, selection rationale, planned hardware
@@ -72,7 +72,7 @@ These values are the source of truth. Every document must agree with them. If yo
 |---|---|---|---|---|
 | Arista DCS-7010T-48 | `core-sw01` | Layer 3 core switch | Arista EOS | Configured |
 | Cisco WS-C3560CX-12TC-S | `access-sw01` | Access switch | Cisco IOS | Configured |
-| Cisco ISR 4321 | `lab-rtr01` | Routing lab router | Cisco IOS XE | Rack-mounted |
+| Cisco ISR 4321 | `lab-rtr01` | Routing lab router | Cisco IOS XE | Installed |
 | Lenovo System x3650 M5 | `pve01` | Virtualization host | Proxmox VE 9 | Installed |
 | Mellanox ConnectX-3 Pro | — | Dual-port 10G SFP+ server uplink | — | Installed |
 
@@ -106,7 +106,7 @@ Convention: the third octet equals the VLAN ID, and the gateway is always `.1`. 
 | 10.10.99.1 | OPNsense (planned) |
 | 10.10.99.11 | core-sw01 |
 | 10.10.99.12 | access-sw01 |
-| 10.10.99.13 | lab-rtr01 (VRF Mgmt-intf) |
+| 10.10.99.13 | lab-rtr01 (VRF Mgmt-intf) (planned) |
 | 10.10.99.20 | x3650 M5 IMM2 |
 | 10.10.99.21 | pve01 |
 
@@ -207,8 +207,8 @@ Write for a **technical hiring manager** skimming in two minutes, and for a **ne
 ### 6.3 Describing problems in the build log
 Record problems plainly: **symptom, cause, fix, and how the fix was verified.** Don't hide what went wrong or dress it up; the troubleshooting is often the most useful part of an entry.
 
-- ✅ "Memory and CPU errors at POST. Cause: traced in the POST and IMM event logs to one DIMM. Fix: reseated it. Verified: all 40 GB reported healthy."
-- ❌ "Had some issues with the uplink but got it working."
+- Good: "Memory and CPU errors at POST. Cause: traced in the POST and IMM event logs to one DIMM. Fix: reseated it. Verified: all 40 GB reported healthy."
+- Avoid: "Had some issues with the uplink but got it working."
 
 Keep each entry short.
 

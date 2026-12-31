@@ -8,10 +8,10 @@ Almost everything in the lab is retired enterprise equipment. Businesses replace
 |---|---|---|---|---|
 | Arista DCS-7010T-48 | `core-sw01` | Layer 3 core switch | Arista EOS | ✅ Configured |
 | Cisco WS-C3560CX-12TC-S | `access-sw01` | Access switch | Cisco IOS | ✅ Configured |
-| Cisco ISR 4321 | `lab-rtr01` | Routing lab router | Cisco IOS XE | ✅ Rack-mounted |
+| Cisco ISR 4321 | `lab-rtr01` | Routing lab router | Cisco IOS XE | ✅ Installed |
 | Lenovo System x3650 M5 | `pve01` | Virtualization host | Proxmox VE 9 | ✅ Installed |
 | Mellanox ConnectX-3 Pro | — | 10G server uplink (dual SFP+) | — | ✅ Installed |
-| 12U wall-mount cabinet | — | Patch panel, cable manager, rear-mounted PDU | — | ✅ Built |
+| 12U wall-mount cabinet | — | Patch panel, cable manager, rear-mounted PDU | — | ✅ Complete |
 
 ---
 
