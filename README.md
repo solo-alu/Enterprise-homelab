@@ -47,7 +47,7 @@ flowchart TB
     CORE == "1G trunk · Et36 ↔ Gi0/13" ==> ACC
     RTR -- "Path A · Gi0/0/0 ↔ Et13" --> CORE
     RTR -- "Path B · Gi0/0/1 ↔ Gi0/11" --> ACC
-    RTR -. "Mgmt VRF · VLAN 99" .-> CORE
+    RTR -. "Mgmt VRF · VLAN 99 (planned)" .-> CORE
     ADM -. "VLAN 99" .-> CORE
 ```
 
@@ -97,7 +97,7 @@ Details and resource planning: [docs/planned-services.md](docs/planned-services.
 | Architecture | Core / access design, out-of-band management, virtualization host |
 | Virtualization | Proxmox VE (KVM) on a ZFS mirror |
 | Infrastructure: Layer 2 | 802.1Q trunking, Rapid PVST+ root placement, LLDP, VTP transparent |
-| Security | SSH v2 only on the Cisco switch, VLAN segmentation, dedicated management VLAN |
+| Security | SSH v2 with local accounts on both switches, unused ports shut down, VLAN segmentation, dedicated management VLAN |
 | Automation | Arista eAPI enabled |
 
 ---
