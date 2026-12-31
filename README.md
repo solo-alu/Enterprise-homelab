@@ -95,13 +95,10 @@ Details and resource planning: [docs/planned-services.md](docs/planned-services.
 | ENCOR domain | Where it's practiced in this lab |
 |---|---|
 | Architecture | Core / access design, out-of-band management, virtualization host |
-| Virtualization | Proxmox VE (KVM), virtual bridges, VLAN-aware networking |
-| Infrastructure: Layer 2 | 802.1Q trunking, Rapid PVST+ root placement, LLDP/CDP, VTP transparent |
-| Infrastructure: Layer 3 | Inter-VLAN routing, OSPF with dual-path failover, eBGP |
-| Infrastructure: IP services | NAT, DHCP, DNS, management VRF |
-| Network assurance | Syslog to ELK, IDS alerting |
-| Security | Device hardening, segmentation, firewall policy, VPN-only management |
-| Automation | Arista eAPI, Ansible, NetBox (later phases) |
+| Virtualization | Proxmox VE (KVM) on a ZFS mirror |
+| Infrastructure: Layer 2 | 802.1Q trunking, Rapid PVST+ root placement, LLDP, VTP transparent |
+| Security | SSH v2 only on the Cisco switch, VLAN segmentation, dedicated management VLAN |
+| Automation | Arista eAPI enabled |
 
 ---
 
