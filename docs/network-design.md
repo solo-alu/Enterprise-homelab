@@ -24,7 +24,7 @@ Gateways (`.1`) will be OPNsense interfaces once the firewall is built.
 | 10.10.99.1 | OPNsense (planned) |
 | 10.10.99.11 | core-sw01 (Arista) |
 | 10.10.99.12 | access-sw01 (Cisco) |
-| 10.10.99.13 | lab-rtr01 (ISR, management VRF) |
+| 10.10.99.13 | lab-rtr01 (ISR, management VRF) (planned) |
 | 10.10.99.20 | x3650 M5 IMM2 |
 | 10.10.99.21 | pve01 (Proxmox) |
 
@@ -56,7 +56,7 @@ Every port has one job: **access** (one untagged VLAN, for an end device), **tru
 |---|---|---|---|---|
 | Gi0/13 | Trunk | 10,20,30,40,99,100 | core-sw01 Et36 | Uplink to the core |
 | Gi0/11 | Access | 30 → 32 | ISR Gi0/0/1 | Becomes transit B |
-| Gi0/1–10 | Access | 30 | Lab devices | PortFast, shut until used |
+| Gi0/1–10 | Access | 30 | Lab devices | Shut until used |
 | Gi0/12, 0/14–16 | Shut down | — | — | |
 
 ### lab-rtr01 (ISR 4321), planned addressing
@@ -79,11 +79,11 @@ Every port has one job: **access** (one untagged VLAN, for an end device), **tru
 |---|---|---|---|
 | 802.1Q | 2 | Arista ↔ Cisco, Arista ↔ server | One link carries every VLAN |
 | Rapid PVST+ | 2 | Both switches | Loop prevention, one tree per VLAN; the Arista is the root bridge (priority 4096) |
-| PortFast + BPDU Guard | 2 | Access ports | Edge ports come up immediately; a port shuts down if a switch is plugged into it |
-| LLDP | 2 | Arista, Cisco, ISR | Vendor-neutral neighbor discovery (enabled explicitly on the Cisco, which ships with CDP only) |
-| CDP | 2 | Cisco ↔ ISR | Cisco-to-Cisco discovery |
+| PortFast + BPDU Guard | 2 | Access ports (planned) | Edge ports come up immediately; a port shuts down if a switch is plugged into it |
+| LLDP | 2 | Arista, Cisco (ISR planned) | Vendor-neutral neighbor discovery (enabled explicitly on the Cisco, which ships with CDP only) |
+| CDP | 2 | Cisco ↔ ISR (planned) | Cisco-to-Cisco discovery |
 | VTP (transparent) | 2 | Cisco | VLANs are defined deliberately and can't be overwritten by another switch |
-| SSH v2 | 7 | All network devices | Encrypted management; Telnet disabled |
+| SSH v2 | 7 | Arista, Cisco (ISR planned) | Encrypted management with local accounts |
 | Arista eAPI | 7 | Arista | HTTPS/JSON API for automation |
 | OSPF | 3 | ISR ↔ Arista (planned) | Dynamic routing with failover across two paths |
 | BGP | 3 | ISR (AS 65001) ↔ Arista (AS 65000) (planned) | eBGP peering over the transit links |
