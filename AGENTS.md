@@ -72,7 +72,7 @@ These values are the source of truth. Every document must agree with them. If yo
 |---|---|---|---|---|
 | Arista DCS-7010T-48 | `core-sw01` | Layer 3 core switch | Arista EOS | Configured |
 | Cisco WS-C3560CX-12TC-S | `access-sw01` | Access switch | Cisco IOS | Configured |
-| Cisco ISR 4321 | `lab-rtr01` | Routing lab router | Cisco IOS XE | Rack-mounted, configuration pending |
+| Cisco ISR 4321 | `lab-rtr01` | Routing lab router | Cisco IOS XE | Rack-mounted |
 | Lenovo System x3650 M5 | `pve01` | Virtualization host | Proxmox VE 9 | Installed |
 | Mellanox ConnectX-3 Pro | — | Dual-port 10G SFP+ server uplink | — | Installed |
 
