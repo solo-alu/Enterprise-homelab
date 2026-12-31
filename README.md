@@ -117,7 +117,7 @@ Details and resource planning: [docs/planned-services.md](docs/planned-services.
 
 ## Security approach
 
-- The switches, IMM2 and Proxmox are managed on an isolated management VLAN; the ISR joins it when it's configured.
+- The switches, IMM2 and Proxmox are managed on an isolated management VLAN.
 - Nothing in the lab is exposed to the internet. Remote access will be VPN-only.
 - Retired equipment no longer receives firmware updates, which is the main reason management is isolated.
 - This repository contains no credentials, public IP addresses or device serial numbers. Configurations will be sanitized before they're published.
