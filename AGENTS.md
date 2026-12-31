@@ -8,7 +8,7 @@ Instructions for AI coding agents (Claude, Copilot, Cursor, Codex and similar) a
 
 This is the public documentation for a **multi-vendor enterprise network homelab**, built from retired enterprise hardware. It serves three purposes:
 
-1. **Portfolio:** it's linked from the owner's resume and LinkedIn, so recruiters and hiring managers read it. Accuracy and professionalism matter more than volume.
+1. **Public record:** it's linked from the owner's resume and LinkedIn. Accuracy matters more than volume.
 2. **Study record:** it documents hands-on practice for **Cisco CCNP Enterprise (ENCOR 350-401)**.
 3. **Reference:** it's the single place where the lab's design (VLANs, IP plan, port maps, cabling) is written down.
 
@@ -205,12 +205,12 @@ Write for a **technical hiring manager** skimming in two minutes, and for a **ne
 - Don't invent specifications, results, benchmarks or numbers. If a value is unknown, leave it out or ask.
 
 ### 6.3 Describing problems in the build log
-Frame issues as **engineering decisions and resolutions**, not failures. State the constraint discovered and what was done about it.
+Record problems plainly: **symptom, cause, fix, and how the fix was verified.** Don't hide what went wrong or dress it up; the troubleshooting is often the most useful part of an entry.
 
-- ✅ "The 3560-CX's SFP ports are 1G only, so the core-to-access trunk uses copper."
-- ❌ "The DAC didn't work and the port kept err-disabling, so I gave up on it."
+- ✅ "Memory and CPU errors at POST. Cause: traced in the POST and IMM event logs to one DIMM. Fix: reseated it. Verified: all 40 GB reported healthy."
+- ❌ "Had some issues with the uplink but got it working."
 
-Keep each entry short: what was done, any constraint found, how it was resolved and how it was verified.
+Keep each entry short.
 
 ### 6.4 Status labels
 Use these consistently, exactly as written:
